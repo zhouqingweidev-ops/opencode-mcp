@@ -11,8 +11,13 @@
     "test:smoke": "node scripts/mcp-smoke-test.mjs",
     "test:e2e": "node scripts/router-e2e-test.mjs",
     "test:opencode-free": "node scripts/opencode-free-smoke-test.mjs",
+    "test:skill": "node scripts/skill-validation.mjs",
+    "test:security": "node scripts/security-test.mjs",
+    "test:closed-loop": "node scripts/closed-loop-check.mjs",
+    "test:failover": "node scripts/failover-check.mjs",
     "models:refresh": "node scripts/refresh-models.mjs",
     "models:status": "node scripts/model-status.mjs",
-    "models:probe-vision": "node scripts/probe-vision-models.mjs"
+    "models:probe-vision": "node scripts/probe-vision-models.mjs",
+    "test:vision": "node scripts/probe-vision-models.mjs"
   }
 }

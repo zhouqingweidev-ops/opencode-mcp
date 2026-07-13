@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { Router } from '../src/router.mjs';
+
+const source = await fs.readFile('src/router.mjs', 'utf8');
+assert.doesNotMatch(source, /shell\s*:\s*true/);
+assert.match(source, /spawn\(opencodeCommand\(\), args/);
+const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'opencode-router-Test Project-'));
+const attachment = path.join(directory, 'legal file (1).pdf');
+await fs.writeFile(attachment, 'fixture');
+let captured;
+const router = new Router({ registry:[{providerID:'opencode',modelID:'deepseek-v4-flash-free',free:true,tier:'cheap',priority:1,verified:true,modalities:['text']}], executor:async input => { captured=input; return {summary:'captured',filesChanged:[]}; } });
+await router.delegate({task:'修复测试 & echo hacked | whoami > hacked.txt',directory,attachments:[attachment],maxTier:'cheap',freeOnly:true});
+assert.equal(captured.task, '修复测试 & echo hacked | whoami > hacked.txt');
+assert.equal(captured.attachments[0], path.resolve(attachment));
+assert.equal((await fs.stat(path.join(directory, 'hacked.txt')).catch(() => null)), null);
+await fs.rm(directory, {recursive:true, force:true});
+console.log('Security test: no shell execution, spaced attachment path, and malicious prompt argument passed safely');

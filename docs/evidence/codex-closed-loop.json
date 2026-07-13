@@ -1,0 +1,52 @@
+{
+  "oneShot": {
+    "status": "completed",
+    "model": "opencode/deepseek-v4-flash-free",
+    "sessionId": "ses_0a6603699ffeVqeC3YgHnU8G0w",
+    "files": [
+      "src/add.mjs"
+    ],
+    "testExitCode": 0,
+    "summaryChars": 103
+  },
+  "session": {
+    "sessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+    "status1": {
+      "sessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+      "status": "completed",
+      "tier": "cheap",
+      "model": "opencode/deepseek-v4-flash-free",
+      "filesChanged": 1,
+      "summary": "Tests pass. Here's what changed:\n\n- **`src/format.mjs`**: `greet` now trims the input, checks it via `validName`, and falls back to `'Friend'` for empty/whitespace-only names."
+    },
+    "review1": {
+      "sessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+      "filesChanged": [
+        "src/format.mjs"
+      ],
+      "testResult": "requested",
+      "summary": "Tests pass. Here's what changed:\n\n- **`src/format.mjs`**: `greet` now trims the input, checks it via `validName`, and falls back to `'Friend'` for empty/whitespace-only names.",
+      "risks": []
+    },
+    "revisedSessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+    "status2": {
+      "sessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+      "status": "completed",
+      "tier": "cheap",
+      "model": "opencode/deepseek-v4-flash-free",
+      "filesChanged": 2,
+      "summary": "All three assertions pass. The added line verifies that `greet('')` falls back to `'Hello Friend'` as expected."
+    },
+    "review2": {
+      "sessionId": "ses_0a66004c0ffeEGCQVy5grSTvCs",
+      "filesChanged": [
+        "src/format.mjs",
+        "test.mjs"
+      ],
+      "testResult": "requested",
+      "summary": "All three assertions pass. The added line verifies that `greet('')` falls back to `'Hello Friend'` as expected.",
+      "risks": []
+    },
+    "finalTestExitCode": 0
+  }
+}

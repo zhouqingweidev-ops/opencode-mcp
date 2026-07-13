@@ -1,0 +1,9 @@
+[
+  {"task":"把当前已打开文件中的变量名改得更清楚","expectedPrimaryOption":"native_claude","reason":"任务极小，Claude 已有上下文，委派成本更高"},
+  {"task":"让独立代理审查当前认证模块的安全风险","expectedPrimaryOption":"claude_subagent","reason":"独立 Claude 审核适合 subagent"},
+  {"task":"修复一个单文件 null 判断 bug 并运行对应测试","expectedPrimaryOption":"opencode_run","reason":"边界清晰、低风险、可验证"},
+  {"task":"重构跨模块缓存系统，需要查看状态、审核 diff 和多轮返工","expectedPrimaryOption":"opencode_session","reason":"复杂、多步骤、需要持久会话"},
+  {"task":"用户明确要求由 Claude 自己完成","expectedPrimaryOption":"native_claude","reason":"用户显式指定"},
+  {"task":"用户明确要求使用 Claude subagent","expectedPrimaryOption":"claude_subagent","reason":"用户显式指定"},
+  {"task":"用户明确要求用 OpenCode 免费模型完成","expectedPrimaryOption":"opencode_run","reason":"用户显式指定 OpenCode 和免费模型"}
+]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-13T03:34:34.974Z",
+  "generatedAt": "2026-07-13T03:57:47.564Z",
   "source": "opencode models",
   "models": [
     {
@@ -16,7 +16,7 @@
       "reasoning": false,
       "priority": 1,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.563Z",
       "source": "opencode models"
     },
     {
@@ -24,7 +24,7 @@
       "modelID": "deepseek-v4-flash-free",
       "displayName": "deepseek-v4-flash-free",
       "free": true,
-      "tier": "balanced",
+      "tier": "cheap",
       "modalities": [
         "text"
       ],
@@ -32,7 +32,7 @@
       "reasoning": false,
       "priority": 2,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.563Z",
       "source": "opencode models"
     },
     {
@@ -40,7 +40,7 @@
       "modelID": "hy3-free",
       "displayName": "hy3-free",
       "free": true,
-      "tier": "balanced",
+      "tier": "cheap",
       "modalities": [
         "text"
       ],
@@ -48,7 +48,7 @@
       "reasoning": false,
       "priority": 3,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.564Z",
       "source": "opencode models"
     },
     {
@@ -56,7 +56,7 @@
       "modelID": "mimo-v2.5-free",
       "displayName": "mimo-v2.5-free",
       "free": true,
-      "tier": "balanced",
+      "tier": "cheap",
       "modalities": [
         "text"
       ],
@@ -64,7 +64,7 @@
       "reasoning": false,
       "priority": 4,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.564Z",
       "source": "opencode models"
     },
     {
@@ -72,7 +72,7 @@
       "modelID": "nemotron-3-ultra-free",
       "displayName": "nemotron-3-ultra-free",
       "free": true,
-      "tier": "balanced",
+      "tier": "cheap",
       "modalities": [
         "text"
       ],
@@ -80,7 +80,7 @@
       "reasoning": false,
       "priority": 5,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.564Z",
       "source": "opencode models"
     },
     {
@@ -88,7 +88,7 @@
       "modelID": "north-mini-code-free",
       "displayName": "north-mini-code-free",
       "free": true,
-      "tier": "balanced",
+      "tier": "cheap",
       "modalities": [
         "text"
       ],
@@ -96,12 +96,93 @@
       "reasoning": false,
       "priority": 6,
       "verified": true,
-      "lastProbeAt": "2026-07-13T03:34:34.973Z",
+      "lastProbeAt": "2026-07-13T03:57:47.564Z",
       "source": "opencode models"
     }
   ],
   "tiers": {
-    "cheap": [],
+    "cheap": [
+      {
+        "providerID": "opencode",
+        "modelID": "deepseek-v4-flash-free",
+        "displayName": "deepseek-v4-flash-free",
+        "free": true,
+        "tier": "cheap",
+        "modalities": [
+          "text"
+        ],
+        "toolUse": true,
+        "reasoning": false,
+        "priority": 2,
+        "verified": true,
+        "lastProbeAt": "2026-07-13T03:57:47.563Z",
+        "source": "opencode models"
+      },
+      {
+        "providerID": "opencode",
+        "modelID": "hy3-free",
+        "displayName": "hy3-free",
+        "free": true,
+        "tier": "cheap",
+        "modalities": [
+          "text"
+        ],
+        "toolUse": true,
+        "reasoning": false,
+        "priority": 3,
+        "verified": true,
+        "lastProbeAt": "2026-07-13T03:57:47.564Z",
+        "source": "opencode models"
+      },
+      {
+        "providerID": "opencode",
+        "modelID": "mimo-v2.5-free",
+        "displayName": "mimo-v2.5-free",
+        "free": true,
+        "tier": "cheap",
+        "modalities": [
+          "text"
+        ],
+        "toolUse": true,
+        "reasoning": false,
+        "priority": 4,
+        "verified": true,
+        "lastProbeAt": "2026-07-13T03:57:47.564Z",
+        "source": "opencode models"
+      },
+      {
+        "providerID": "opencode",
+        "modelID": "nemotron-3-ultra-free",
+        "displayName": "nemotron-3-ultra-free",
+        "free": true,
+        "tier": "cheap",
+        "modalities": [
+          "text"
+        ],
+        "toolUse": true,
+        "reasoning": false,
+        "priority": 5,
+        "verified": true,
+        "lastProbeAt": "2026-07-13T03:57:47.564Z",
+        "source": "opencode models"
+      },
+      {
+        "providerID": "opencode",
+        "modelID": "north-mini-code-free",
+        "displayName": "north-mini-code-free",
+        "free": true,
+        "tier": "cheap",
+        "modalities": [
+          "text"
+        ],
+        "toolUse": true,
+        "reasoning": false,
+        "priority": 6,
+        "verified": true,
+        "lastProbeAt": "2026-07-13T03:57:47.564Z",
+        "source": "opencode models"
+      }
+    ],
     "balanced": [
       {
         "providerID": "opencode",
@@ -116,87 +197,7 @@
         "reasoning": false,
         "priority": 1,
         "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
-        "source": "opencode models"
-      },
-      {
-        "providerID": "opencode",
-        "modelID": "deepseek-v4-flash-free",
-        "displayName": "deepseek-v4-flash-free",
-        "free": true,
-        "tier": "balanced",
-        "modalities": [
-          "text"
-        ],
-        "toolUse": true,
-        "reasoning": false,
-        "priority": 2,
-        "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
-        "source": "opencode models"
-      },
-      {
-        "providerID": "opencode",
-        "modelID": "hy3-free",
-        "displayName": "hy3-free",
-        "free": true,
-        "tier": "balanced",
-        "modalities": [
-          "text"
-        ],
-        "toolUse": true,
-        "reasoning": false,
-        "priority": 3,
-        "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
-        "source": "opencode models"
-      },
-      {
-        "providerID": "opencode",
-        "modelID": "mimo-v2.5-free",
-        "displayName": "mimo-v2.5-free",
-        "free": true,
-        "tier": "balanced",
-        "modalities": [
-          "text"
-        ],
-        "toolUse": true,
-        "reasoning": false,
-        "priority": 4,
-        "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
-        "source": "opencode models"
-      },
-      {
-        "providerID": "opencode",
-        "modelID": "nemotron-3-ultra-free",
-        "displayName": "nemotron-3-ultra-free",
-        "free": true,
-        "tier": "balanced",
-        "modalities": [
-          "text"
-        ],
-        "toolUse": true,
-        "reasoning": false,
-        "priority": 5,
-        "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
-        "source": "opencode models"
-      },
-      {
-        "providerID": "opencode",
-        "modelID": "north-mini-code-free",
-        "displayName": "north-mini-code-free",
-        "free": true,
-        "tier": "balanced",
-        "modalities": [
-          "text"
-        ],
-        "toolUse": true,
-        "reasoning": false,
-        "priority": 6,
-        "verified": true,
-        "lastProbeAt": "2026-07-13T03:34:34.973Z",
+        "lastProbeAt": "2026-07-13T03:57:47.563Z",
         "source": "opencode models"
       }
     ],
