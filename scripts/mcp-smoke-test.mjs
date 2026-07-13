@@ -1,0 +1,2 @@
+import { spawn } from 'node:child_process';
+const p=spawn(process.execPath,['src/server.mjs'],{stdio:['pipe','pipe','inherit']}); let data=''; p.stdout.on('data',d=>data+=d); p.stdin.write(JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/list'})+'\n'); setTimeout(()=>{ try { const msg=JSON.parse(data); const count=msg.result?.tools?.length ?? 0; if(count !== 7) process.exitCode=1; console.log(`MCP smoke: ${count} public tools`); } finally { p.kill(); } },2500);

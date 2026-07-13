@@ -1,0 +1,7 @@
+node_modules/
+state/model-availability.json
+state/usage.json
+*.log
+.env
+.env.*
+!.env.example
